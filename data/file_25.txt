@@ -1,0 +1,4 @@
+Anki change log
+- suspended 40 organic chem cards
+- added 12 amino acid cards
+- reset psych/soc deck

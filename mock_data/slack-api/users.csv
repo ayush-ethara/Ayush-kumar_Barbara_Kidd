@@ -1,0 +1,7 @@
+id,name,real_name,email,is_admin,is_bot,tz,status_text,presence
+U0BARB,barb,Barbara Kidd,barbara.kidd@finthesiss.ai,true,false,America/New_York,screening prep,active
+U0WARNER,fwarner,Faith Warner,faith.warner@gmail.com,true,false,America/New_York,clinic,active
+U0DANA,dwhitfield,Dana Whitfield,dana.whitfield@suppliesplus.example,false,false,America/New_York,,active
+U0MARCUS,mlee,Marcus Lee,marcus.lee@gmail.com,false,false,America/New_York,,away
+U0RENEE,rpark,Renee Park,renee.park@gmail.com,false,false,America/New_York,,active
+U0RICH,prichard,Richard Osborne,pastor.richard.osborne@gmail.com,false,false,America/New_York,,away

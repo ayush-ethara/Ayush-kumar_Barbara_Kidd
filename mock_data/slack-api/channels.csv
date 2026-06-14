@@ -1,0 +1,4 @@
+id,name,is_private,is_archived,topic,purpose,creator,created,num_members
+C0SCREEN,diabetes-screening-vol,false,false,Nov 21 screening,Volunteer coordination for the Nov 21 screening,U0WARNER,1791500000,6
+C0GEN,general,false,false,Church volunteers,Company-wide announcements,U0RICH,1780000000,6
+C0POET,poetry-circle,false,false,Open mic,Feature and open mic planning,U0BARB,1782000000,4

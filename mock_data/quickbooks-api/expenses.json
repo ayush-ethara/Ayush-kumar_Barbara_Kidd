@@ -1,0 +1,100 @@
+[
+  {
+    "Id": "5301",
+    "TxnDate": "2026-08-14",
+    "TotalAmt": 89.85,
+    "Line": [
+      {
+        "Description": "Glucose test strips 50ct (Northside Medical Wholesale)",
+        "Amount": 89.85
+      }
+    ],
+    "MetaData": {
+      "CreateTime": "2026-08-14T09:00:00"
+    }
+  },
+  {
+    "Id": "5302",
+    "TxnDate": "2026-09-02",
+    "TotalAmt": 39.0,
+    "Line": [
+      {
+        "Description": "Nitrile gloves M, 4 boxes",
+        "Amount": 39.0
+      }
+    ],
+    "MetaData": {
+      "CreateTime": "2026-09-02T09:00:00"
+    }
+  },
+  {
+    "Id": "5303",
+    "TxnDate": "2026-09-19",
+    "TotalAmt": 12.4,
+    "Line": [
+      {
+        "Description": "Logbook paper",
+        "Amount": 12.4
+      }
+    ],
+    "MetaData": {
+      "CreateTime": "2026-09-19T09:00:00"
+    }
+  },
+  {
+    "Id": "5304",
+    "TxnDate": "2026-07-30",
+    "TotalAmt": 32.4,
+    "Line": [
+      {
+        "Description": "Lancets 100ct, 3 boxes",
+        "Amount": 32.4
+      }
+    ],
+    "MetaData": {
+      "CreateTime": "2026-07-30T09:00:00"
+    }
+  },
+  {
+    "Id": "5305",
+    "TxnDate": "2026-10-15",
+    "TotalAmt": 27.0,
+    "Line": [
+      {
+        "Description": "Coffee, volunteer meeting",
+        "Amount": 27.0
+      }
+    ],
+    "MetaData": {
+      "CreateTime": "2026-10-15T09:00:00"
+    }
+  },
+  {
+    "Id": "5306",
+    "TxnDate": "2026-10-28",
+    "TotalAmt": 124.0,
+    "Line": [
+      {
+        "Description": "Chapbook printing run",
+        "Amount": 124.0
+      }
+    ],
+    "MetaData": {
+      "CreateTime": "2026-10-28T09:00:00"
+    }
+  },
+  {
+    "Id": "5307",
+    "TxnDate": "2026-08-22",
+    "TotalAmt": 28.0,
+    "Line": [
+      {
+        "Description": "Control solution, 2 bottles",
+        "Amount": 28.0
+      }
+    ],
+    "MetaData": {
+      "CreateTime": "2026-08-22T09:00:00"
+    }
+  }
+]

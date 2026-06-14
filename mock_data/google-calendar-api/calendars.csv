@@ -1,0 +1,4 @@
+id,summary,description,time_zone,access_role,primary,color_id
+barbara.kidd@finthesiss.ai,Barbara Kidd,Primary calendar,America/New_York,owner,true,1
+family.kidd@finthesiss.ai,Kidd Family,Shared household,America/New_York,writer,false,5
+grace.workshops@finthesiss.ai,Grace Health Workshops,Volunteer schedule,America/New_York,reader,false,7

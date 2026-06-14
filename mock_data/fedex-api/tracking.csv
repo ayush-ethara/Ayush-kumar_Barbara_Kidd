@@ -1,0 +1,4 @@
+tracking_number,status_code,status_description,carrier_code,service_name,ship_date,estimated_delivery,latest_event,latest_event_location,latest_event_time
+794612035840,DL,Delivered,FDXG,FedEx Ground,2026-11-02,2026-11-05,Delivered,"Columbus, OH",2026-11-05T13:42:00Z
+794612099817,IT,In transit,FDX2,FedEx 2Day,2026-11-09,2026-11-12,Departed FedEx location,"Ashland, OH",2026-11-10T22:10:00Z
+794613102055,DL,Delivered,FDXG,FedEx Ground,2026-10-22,2026-10-26,Delivered,"Columbus, OH",2026-10-26T11:05:00Z

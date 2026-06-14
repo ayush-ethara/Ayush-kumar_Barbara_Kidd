@@ -1,0 +1,5 @@
+tracking_number,service_code,service_name,ship_date,origin_zip,dest_zip,weight_lb,currency,total_charge,label_url
+1Z99W4A60399472811,03,UPS Ground,2026-11-18,45402,43229,3.0,USD,14.80,https://ups.example/labels/1Z99W4A60399472811.gif
+1Z99W4A60388120355,03,UPS Ground,2026-10-30,43215,43229,6.0,USD,11.05,https://ups.example/labels/1Z99W4A60388120355.gif
+1Z99W4A60377455219,02,UPS 2nd Day Air,2026-11-10,60607,43215,1.0,USD,21.40,https://ups.example/labels/1Z99W4A60377455219.gif
+1Z99W4A60366998102,03,UPS Ground,2026-09-24,43004,43229,8.5,USD,17.65,https://ups.example/labels/1Z99W4A60366998102.gif

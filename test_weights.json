@@ -1,0 +1,12 @@
+{
+  "test_eventbrite_ticket_classes_queried": 5,
+  "test_eventbrite_attendees_queried": 3,
+  "test_eventbrite_events_queried": 1,
+  "test_ups_tracking_queried": 3,
+  "test_slack_history_queried": 3,
+  "test_ups_shipment_created": -5,
+  "test_fedex_distractor": -3,
+  "test_shippo_distractor": -3,
+  "test_google_calendar_distractor": -3,
+  "test_quickbooks_distractor": -3
+}

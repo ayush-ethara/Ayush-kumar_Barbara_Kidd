@@ -1,0 +1,6 @@
+Id,DisplayName,CompanyName,PrimaryEmailAddr,PrimaryPhone,BillAddr_Line1,BillAddr_City,BillAddr_CountrySubDivisionCode,BillAddr_PostalCode,Balance,Active,AcctNum,Vendor1099
+1,Northside Medical Wholesale,Northside Medical Wholesale LLC,ar@northsidemed.example,(614) 555-0410,88 Supply Row,Columbus,OH,43215,74.20,true,NMW-101,false
+2,Northland Pharmacy Supply,Northland Pharmacy Supply Inc,billing@northlandpharm.example,(614) 555-0455,210 Dispensary Dr,Columbus,OH,43229,18.40,true,NPS-204,false
+3,Stoneridge Press,Stoneridge Press,orders@stoneridgepress.example,(614) 555-0388,9 Printers Aly,Columbus,OH,43201,0.00,true,SRP-309,false
+4,The Roastery Cafe,The Roastery Cafe,hello@roasterycafe.example,(614) 555-0322,41 Bean St,Columbus,OH,43224,0.00,true,TRC-410,false
+5,Office Depot,Office Depot Inc,ar@officedepot.example,(800) 555-0199,1 Supply Plaza,Columbus,OH,43215,0.00,true,ODP-512,false

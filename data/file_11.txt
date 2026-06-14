@@ -1,0 +1,5 @@
+MCAT Biochem - glycolysis quick notes
+- Hexokinase traps glucose as G6P
+- Rate-limiting: PFK-1
+- Net 2 ATP, 2 NADH per glucose
+Review Krebs tomorrow night.

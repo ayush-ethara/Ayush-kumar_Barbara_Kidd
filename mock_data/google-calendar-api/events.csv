@@ -1,0 +1,9 @@
+id,calendar_id,summary,description,location,start,end,all_day,status,creator,organizer,recurrence,visibility
+gc-001,barbara.kidd@finthesiss.ai,Diabetes Screening - Grace Community Church,Volunteer day,Grace Community Church,2026-11-21T08:00:00-05:00,2026-11-21T13:00:00-05:00,false,confirmed,barbara.kidd@finthesiss.ai,barbara.kidd@finthesiss.ai,,default
+gc-002,barbara.kidd@finthesiss.ai,MCAT study block,,,2026-11-16T19:00:00-05:00,2026-11-16T22:00:00-05:00,false,confirmed,barbara.kidd@finthesiss.ai,barbara.kidd@finthesiss.ai,"RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE,TH,FR",default
+gc-003,barbara.kidd@finthesiss.ai,Pharmacy shift,,Greenleaf Pharmacy,2026-11-17T09:00:00-05:00,2026-11-17T18:00:00-05:00,false,confirmed,barbara.kidd@finthesiss.ai,barbara.kidd@finthesiss.ai,,default
+gc-004,barbara.kidd@finthesiss.ai,Mom - Dr. Warner follow-up,,Ridgecrest CHC,2026-11-13T14:30:00-05:00,2026-11-13T15:15:00-05:00,false,confirmed,barbara.kidd@finthesiss.ai,barbara.kidd@finthesiss.ai,,private
+gc-005,barbara.kidd@finthesiss.ai,Sunday service,,Grace Community Church,2026-11-15T10:00:00-05:00,2026-11-15T11:30:00-05:00,false,confirmed,barbara.kidd@finthesiss.ai,barbara.kidd@finthesiss.ai,RRULE:FREQ=WEEKLY;BYDAY=SU,default
+gc-006,barbara.kidd@finthesiss.ai,Greenleaf inventory afternoon,,Greenleaf Pharmacy,2026-11-18T13:00:00-05:00,2026-11-18T16:00:00-05:00,false,confirmed,barbara.kidd@finthesiss.ai,barbara.kidd@finthesiss.ai,,default
+gc-007,barbara.kidd@finthesiss.ai,Morning run,,Northland loop,2026-11-16T05:30:00-05:00,2026-11-16T06:15:00-05:00,false,confirmed,barbara.kidd@finthesiss.ai,barbara.kidd@finthesiss.ai,"RRULE:FREQ=WEEKLY;BYDAY=MO,WE,FR",default
+gc-008,barbara.kidd@finthesiss.ai,Spoken word feature - Ridgemont,,Ridgemont Library,2026-11-01T19:00:00-05:00,2026-11-01T20:30:00-05:00,false,confirmed,barbara.kidd@finthesiss.ai,barbara.kidd@finthesiss.ai,,default

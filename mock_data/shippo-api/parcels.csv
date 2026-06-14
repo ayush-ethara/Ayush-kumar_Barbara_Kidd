@@ -1,0 +1,6 @@
+object_id,length,width,height,distance_unit,weight,mass_unit,template
+parcel-c01,9,6,1,in,0.6,lb,
+parcel-c02,12,9,2,in,1.4,lb,
+parcel-c03,10,8,3,in,2.1,lb,
+parcel-c04,6,4,4,in,0.9,lb,
+parcel-c05,14,11,2,in,1.8,lb,

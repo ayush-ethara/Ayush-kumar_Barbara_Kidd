@@ -1,0 +1,5 @@
+tracking_number,status_type,status_code,status_description,service_name,ship_date,scheduled_delivery,latest_activity,latest_activity_location,latest_activity_time
+1Z99W4A60399472811,I,003,In Transit,UPS Ground,2026-11-18,2026-11-23,Departed Facility,"Dayton, OH, US",2026-11-19T02:14:00Z
+1Z99W4A60388120355,D,011,Delivered,UPS Ground,2026-10-30,2026-11-03,Delivered,"Columbus, OH, US",2026-11-03T13:22:00Z
+1Z99W4A60377455219,I,003,In Transit,UPS 2nd Day Air,2026-11-10,2026-11-18,Out for Delivery,"Columbus, OH, US",2026-11-18T08:40:00Z
+1Z99W4A60366998102,D,011,Delivered,UPS Ground,2026-09-24,2026-09-30,Delivered,"Columbus, OH, US",2026-09-30T15:01:00Z

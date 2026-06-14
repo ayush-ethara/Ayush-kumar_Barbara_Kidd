@@ -1,0 +1,4 @@
+tracking_number,service_type,service_name,ship_date,origin_zip,dest_zip,weight_lb,currency,net_charge,label_url
+794612035840,FEDEX_GROUND,FedEx Ground,2026-11-02,30301,43229,2.0,USD,12.30,https://fedex.example/labels/794612035840.pdf
+794612099817,FEDEX_2DAY,FedEx 2Day,2026-11-09,44805,43229,4.0,USD,19.10,https://fedex.example/labels/794612099817.pdf
+794613102055,FEDEX_GROUND,FedEx Ground,2026-10-22,10001,43229,1.0,USD,9.85,https://fedex.example/labels/794613102055.pdf
